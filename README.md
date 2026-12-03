@@ -33,9 +33,9 @@
   </tr>
   <tr>
     <td><b>Build</b></td>
-    <td>Python 3.7; <code>ninja</code></td>
-    <td>Python 3.7; <code>ninja</code></td>
-    <td>Python 3.7; <code>ninja</code></td>
+    <td>Python 3.9+; <code>ninja</code></td>
+    <td>Python 3.9+; <code>ninja</code></td>
+    <td>Python 3.9+; <code>ninja</code></td>
     <td>Python 2.7; <code>ninja</code>; SDK10.13</td>
   </tr>
   <tr>
