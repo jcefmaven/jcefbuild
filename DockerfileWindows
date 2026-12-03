@@ -1,5 +1,9 @@
 FROM friwidev/jcefdocker:windows-latest
 
+# The base image ships Python 3.7.2, but current JCEF CMake requires Python 3.9-3.14.
+RUN choco install python314 --version=3.14.10 --confirm --limit-output --timeout 216000 && rmdir /S /Q C:\chococache
+ENV PYTHON_EXECUTABLE=C:/Python314/python.exe
+
 WORKDIR C:/
 
 #Copy cmake patching script
